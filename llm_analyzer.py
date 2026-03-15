@@ -36,8 +36,8 @@ Principi del ragionamento sillogistico che applichi:
 
     def __init__(
         self,
-        model: str = "llama3.2",           # cambia con il tuo modello Ollama
-        base_url: str = "http://localhost:11434",
+        model: str = "llama3.2:8b",           # cambia con il tuo modello Ollama
+        base_url: str = "http://172.16.16.206:11434",
         temperature: float = 0.1,           # bassa per risposte deterministiche
         max_tokens: int = 2048,
         timeout: int = 120,

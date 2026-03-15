@@ -27,7 +27,7 @@ class VectorStore:
         persist_directory: str = "./chroma_db",
         embedding_model: str = "nomic-embed-text",   # modello Ollama per embedding
         use_ollama_embeddings: bool = True,
-        ollama_base_url: str = "http://localhost:11434",
+        ollama_base_url: str = "http://172.16.16.206:11434",
     ):
         self.persist_directory = persist_directory
         self.embedding_model = embedding_model
@@ -249,7 +249,7 @@ class VectorStore:
 def build_and_populate_store(
     persist_directory: str = "./chroma_db",
     use_ollama: bool = True,
-    ollama_url: str = "http://localhost:11434"
+    ollama_url: str = "http://172.16.16.206:11434"
 ) -> VectorStore:
     """
     Factory: crea e popola il vector store con la knowledge base legale.

@@ -28,8 +28,8 @@ class DataAugmentor:
 
     def __init__(
         self,
-        ollama_model: str = "llama3.2",
-        ollama_url: str = "http://localhost:11434",
+        ollama_model: str = "mistral:latest",
+        ollama_url: str = "http://172.16.16.206:11434",
         augmentation_factor: int = 3,    # quante varianti per clausola
         temperature: float = 0.7,        # più alta = più diversità
     ):

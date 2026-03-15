@@ -217,7 +217,7 @@ class DatasetExporter:
         self,
         entries: List,
         chroma_dir: str = "../contract_analyzer/chroma_db",
-        ollama_url: str = "http://localhost:11434"
+        ollama_url: str = "http://172.16.16.206:11434"
     ) -> int:
         """
         Indicizza gli esempi reali nel ChromaDB per il GraphRAG.
@@ -332,7 +332,7 @@ def build_dataset(
     only_augment: bool = False,
     use_llm: bool = True,
     ollama_model: str = "llama3.2",
-    ollama_url: str = "http://localhost:11434",
+    ollama_url: str = "http://172.16.16.206:11434",
     chroma_dir: str = "../contract_analyzer/chroma_db",
     augment_factor: int = 3,
     n_template_per_cat: int = 10,
@@ -508,7 +508,7 @@ def main():
     parser.add_argument("--no-llm", action="store_true",
                         help="Disabilita augmentation LLM")
     parser.add_argument("--model", default="llama3.2", help="Modello Ollama")
-    parser.add_argument("--ollama-url", default="http://localhost:11434")
+    parser.add_argument("--ollama-url", default="http://172.16.16.206:11434")
     parser.add_argument("--chroma-dir", default="../contract_analyzer/chroma_db")
     parser.add_argument("--augment-factor", type=int, default=3)
     parser.add_argument("--template-per-cat", type=int, default=10)

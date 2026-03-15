@@ -94,7 +94,7 @@ class ContractAnalysisPipeline:
     def __init__(
         self,
         ollama_model: str = "llama3.2",
-        ollama_url: str = "http://localhost:11434",
+        ollama_url: str = "http://172.16.16.206:11434",
         chroma_dir: str = "./chroma_db",
         use_ollama_embeddings: bool = True,
         use_llm: bool = True,
@@ -309,7 +309,7 @@ def main():
     parser.add_argument("--contract", type=str, help="Percorso al file .txt del contratto")
     parser.add_argument("--demo", action="store_true", help="Usa il contratto demo interno")
     parser.add_argument("--model", type=str, default="llama3.2", help="Modello Ollama (default: llama3.2)")
-    parser.add_argument("--ollama-url", type=str, default="http://localhost:11434")
+    parser.add_argument("--ollama-url", type=str, default="http://172.16.16.206:11434")
     parser.add_argument("--chroma-dir", type=str, default="./chroma_db")
     parser.add_argument("--no-llm", action="store_true", help="Disabilita analisi LLM (solo regex + regole)")
     parser.add_argument("--no-ollama-embeddings", action="store_true",
