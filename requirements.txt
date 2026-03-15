@@ -1,0 +1,21 @@
+# Analizzatore Clausole Vessatorie - Dipendenze Python
+# Installa con: pip install -r requirements.txt
+
+# LLM locale (client Ollama)
+ollama>=0.2.0                         # client Python per Ollama
+
+# Database vettoriale (GraphRAG)
+chromadb>=0.5.0                        # vector store persistente
+
+# Embedding (scegli uno dei due)
+# Opzione A: via Ollama (consigliata, richiede `ollama pull nomic-embed-text`)
+requests>=2.31.0                       # HTTP client per Ollama REST API
+
+# Opzione B: embedding locale senza Ollama (fallback)
+sentence-transformers>=2.7.0           # paraphrase-multilingual-MiniLM-L12-v2
+
+# Parsing e utilità
+regex>=2023.0.0                        # regex avanzato (opzionale)
+
+# Dev / testing
+pytest>=8.0.0
