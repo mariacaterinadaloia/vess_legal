@@ -1,0 +1,10 @@
+pip install -r requirements_dataset.txt
+
+# Pipeline completa (scraping → parsing → augmentation → export)
+python build_dataset.py
+
+# Solo augmentation se hai già i dati
+python build_dataset.py --skip-scraping
+
+# Senza Ollama (solo scraping + parsing, niente LLM)
+python build_dataset.py --no-llm
